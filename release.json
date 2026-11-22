@@ -1,5 +1,5 @@
 {
-  "released": "2026-11-21",
+  "released": "2026-11-22",
   "base_url": "https://abnerz-bit.github.io",
   "channel": "test",
   "ios": {
@@ -17,15 +17,15 @@
     "bytes": 2282650
   },
   "android": {
-    "version": "3.0.32",
-    "build": "48",
+    "version": "3.0.33",
+    "build": "49",
     "package_id": "com.cloudpokerai.android",
     "minimum_os": "10",
     "signing": "debug",
     "default_server_url": "ws://34.92.43.40:8080",
-    "source_commit": "5ecb9c5c9fd8230968d0f5c033f2fe718d1f222e",
-    "file": "/downloads/cloud-poker-ai-android-3.0.32-48-5ecb9c5-debug.apk",
-    "sha256": "4468a53b8b2ae912924969c9f576de910a5bebd5c11a7dc120a76ce7bc5c2c05",
-    "bytes": 4965101
+    "source_commit": "864693745d811bf82785886e8a0143fc85a7901e",
+    "file": "/downloads/cloud-poker-ai-android-3.0.33-49-8646937-debug.apk",
+    "sha256": "ec225dea6fc4b065f23b4b2fcb29f5f7cae8ed4e0edd9c8f67626fb3fa5e554e",
+    "bytes": 4965261
   }
 }
