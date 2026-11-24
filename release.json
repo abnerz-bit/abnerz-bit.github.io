@@ -3,18 +3,18 @@
   "base_url": "https://abnerz-bit.github.io",
   "channel": "test",
   "ios": {
-    "version": "3.0.27",
-    "build": "255",
+    "version": "3.0.28",
+    "build": "256",
     "bundle_id": "com.il8k.tt",
     "display_name": "DL Vision",
     "default_server_url": "ws://34.92.43.40:8080",
     "minimum_os": "16.6",
     "signing": "ad-hoc; registered devices only",
     "valid_until_utc": "2027-08-24T05:56:40Z",
-    "source_commit": "6ae33dc25d87776e021f90ec8dbb33726b4eefba",
-    "file": "/downloads/cloud-poker-ai-ios-3.0.27-255-6ae33dc2.ipa",
-    "sha256": "78712c5c1e96b66b946a7f3d16061e3612ab7c9f2bf0073c50ed5da941ed2b05",
-    "bytes": 2283038
+    "source_commit": "8ec5b739072e68c38d9e3b792124067a0b6d849b",
+    "file": "/downloads/cloud-poker-ai-ios-3.0.28-256-8ec5b739.ipa",
+    "sha256": "dabc1d5a3443c76ce7d89b543371dd334bb75e0a74079625cbfc9f1a95a8ff58",
+    "bytes": 2308152
   },
   "android": {
     "version": "3.0.34",
