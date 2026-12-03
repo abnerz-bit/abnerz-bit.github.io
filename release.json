@@ -17,15 +17,15 @@
     "bytes": 2308152
   },
   "android": {
-    "version": "3.0.39-rc1",
-    "build": "62",
+    "version": "3.0.39-rc2",
+    "build": "63",
     "package_id": "com.cloudpokerai.android",
     "minimum_os": "10",
     "signing": "debug",
     "default_server_url": "ws://34.92.43.40:8080",
-    "source_commit": "945c6d27aa1b666254da6dfef29d63e4594e8665",
-    "file": "/downloads/cloud-poker-ai-android-3.0.39-rc1-62-945c6d2-debug.apk",
-    "sha256": "eed12822cf96f9edca09883c6d330e33792d1caa4622d32461dd1d0156baec3e",
-    "bytes": 5162196
+    "source_commit": "dfdc1390c46986273095e679d6bb66a345c5b969",
+    "file": "/downloads/cloud-poker-ai-android-3.0.39-rc2-63-dfdc139-debug.apk",
+    "sha256": "f211f42884d29d14153fdc6517c1615b0be04bc0295e7bdac5704c643ac0a765",
+    "bytes": 5165968
   }
 }
