@@ -11,7 +11,7 @@
 					<key>kind</key>
 					<string>software-package</string>
 					<key>url</key>
-					<string>https://abnerz-bit.github.io/downloads/cloud-poker-ai-ios-3.0.28-256-8ec5b739.ipa</string>
+					<string>https://abnerz-bit.github.io/downloads/DL-Vision-3.0.34-268-19cb403c.ipa</string>
 				</dict>
 			</array>
 			<key>metadata</key>
@@ -19,7 +19,7 @@
 				<key>bundle-identifier</key>
 				<string>com.il8k.tt</string>
 				<key>bundle-version</key>
-				<string>256</string>
+				<string>268</string>
 				<key>kind</key>
 				<string>software</string>
 				<key>title</key>

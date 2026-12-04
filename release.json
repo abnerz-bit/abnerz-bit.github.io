@@ -1,31 +1,31 @@
 {
-  "released": "2026-12-03",
+  "released": "2026-12-04",
   "base_url": "https://abnerz-bit.github.io",
   "channel": "test",
   "ios": {
-    "version": "3.0.28",
-    "build": "256",
+    "version": "3.0.34",
+    "build": "268",
     "bundle_id": "com.il8k.tt",
     "display_name": "DL Vision",
     "default_server_url": "ws://34.92.43.40:8080",
     "minimum_os": "16.6",
     "signing": "ad-hoc; registered devices only",
     "valid_until_utc": "2027-08-24T05:56:40Z",
-    "source_commit": "8ec5b739072e68c38d9e3b792124067a0b6d849b",
-    "file": "/downloads/cloud-poker-ai-ios-3.0.28-256-8ec5b739.ipa",
-    "sha256": "dabc1d5a3443c76ce7d89b543371dd334bb75e0a74079625cbfc9f1a95a8ff58",
-    "bytes": 2308152
+    "source_commit": "19cb403ca4c802090a1422e11ed8d881fc561276",
+    "file": "/downloads/DL-Vision-3.0.34-268-19cb403c.ipa",
+    "sha256": "035d8db9103e6eae3dd94c8a127231d27f98f396a5fc529b12eeff06f929350a",
+    "bytes": 2400531
   },
   "android": {
-    "version": "3.0.39",
-    "build": "65",
+    "version": "3.0.40",
+    "build": "66",
     "package_id": "com.cloudpokerai.android",
     "minimum_os": "10",
     "signing": "debug",
     "default_server_url": "ws://34.92.43.40:8080",
-    "source_commit": "4ca265bd4e4d646965666cf8c323cc032991286f",
-    "file": "/downloads/cloud-poker-ai-android-3.0.39-65-4ca265b-debug.apk",
-    "sha256": "5a1f63905cbb7576240f7c86f432ac5c91575cb2093a6379262c0f8cc96819c2",
-    "bytes": 5167580
+    "source_commit": "19cb403ca4c802090a1422e11ed8d881fc561276",
+    "file": "/downloads/DL-Vision-3.0.40-66-19cb403c.apk",
+    "sha256": "d2f568efb00331c3f2484eb245b65fcbd3fcbda2728a4d4f4b8f46b56885217b",
+    "bytes": 5168208
   }
 }
