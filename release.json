@@ -17,15 +17,15 @@
     "bytes": 2400531
   },
   "android": {
-    "version": "3.0.40",
-    "build": "66",
+    "version": "3.0.41",
+    "build": "67",
     "package_id": "com.cloudpokerai.android",
     "minimum_os": "10",
     "signing": "debug",
     "default_server_url": "ws://34.92.43.40:8080",
-    "source_commit": "19cb403ca4c802090a1422e11ed8d881fc561276",
-    "file": "/downloads/DL-Vision-3.0.40-66-19cb403c.apk",
-    "sha256": "d2f568efb00331c3f2484eb245b65fcbd3fcbda2728a4d4f4b8f46b56885217b",
-    "bytes": 5168208
+    "source_commit": "990e87c237a241da91cde178827ac56d1e8ed483",
+    "file": "/downloads/DL-Vision-3.0.41-67-990e87c2.apk",
+    "sha256": "5a40e6c6c5f9df95cfc5cc66c190a1e7cf6c2da9095d04795bfe0a5acd6d8b70",
+    "bytes": 5168220
   }
 }
