@@ -1,20 +1,20 @@
 {
-  "released": "2026-12-28",
+  "released": "2026-12-29",
   "base_url": "https://abnerz-bit.github.io",
   "channel": "test",
   "ios": {
-    "version": "3.0.43",
-    "build": "284",
+    "version": "3.0.46",
+    "build": "289",
     "bundle_id": "com.il8k.tt",
     "display_name": "DL Vision",
     "default_server_url": "ws://34.92.43.40:8080",
     "minimum_os": "16.6",
     "signing": "ad-hoc; registered devices only",
     "valid_until_utc": "2027-08-24T05:56:40Z",
-    "source_commit": "b9914bf0caa4b2580626a39fa893c95bcd01b424",
-    "file": "/downloads/DL-Vision-3.0.43-284-b9914bf0.ipa",
-    "sha256": "d731217d1fe82872fb9f479d8c72f2539ffdf7e65dc34b3fdf2372201a2f7a4c",
-    "bytes": 2690904
+    "source_commit": "78f50240d51eede67ff39820b60585566bf5afdb",
+    "file": "/downloads/DL-Vision-3.0.46-289-78f50240.ipa",
+    "sha256": "ca2ecd7c9d37d4bec80c2b770f4f54e6b5132bbe6d0ca83a5ade22e39bdda0bc",
+    "bytes": 2791799
   },
   "android": {
     "version": "3.0.50",
